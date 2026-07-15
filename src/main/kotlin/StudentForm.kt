@@ -1,6 +1,6 @@
 data class StudentForm(
-    var name: String = "",
-    var lastName: String = "",
-    var age: String = "",
-    var university: String = "",
+    var name: String = "khalid ",
+    var lastName: String = " alloush ",
+    var age: String = "22",
+    var university: String = " JUST ",
 )
